@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:41:57.393Z",
+  "generatedAt": "2026-12-01T02:34:10.175Z",
   "shows": {
     "realyield": [
       {
@@ -61,6 +61,13 @@
     ],
     "theclose": [
       {
+        "v": "Vgn2HgHaxtY",
+        "title": "Stocks Rally as Anthropic Rebounds & AI Optimism Returns",
+        "length": "1:34:40",
+        "date": "2026-11-30",
+        "exact": false
+      },
+      {
         "v": "isFCC0mJuzU",
         "title": "Markets Stage a Stunning Reversal Ahead of Thanksgiving",
         "length": "1:29:50",
@@ -107,13 +114,6 @@
         "title": "Stocks End Lower For A 4th Straight Session, Nvidia Earnings",
         "length": "1:40:48",
         "date": "2026-11-17",
-        "exact": false
-      },
-      {
-        "v": "Yt_wdKWStqM",
-        "title": "Tech Under Pressure Ahead of Anthropic IPO, Stock Selloff Continues",
-        "length": "1:31:24",
-        "date": "2026-11-16",
         "exact": false
       }
     ],
