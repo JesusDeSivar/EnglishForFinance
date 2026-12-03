@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:02:04.925Z",
+  "generatedAt": "2026-12-03T07:48:17.561Z",
   "shows": {
     "realyield": [
       {
@@ -7,6 +7,20 @@
         "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
         "length": "42:54",
         "date": "2026-11-13",
+        "exact": false
+      },
+      {
+        "v": "MUjZPuDYXUs",
+        "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
+        "length": "41:38",
+        "date": "2026-11-03",
+        "exact": false
+      },
+      {
+        "v": "dq-oE539kzU",
+        "title": "Bond Yields Soar, Spiking Fed Rate Hike Bets",
+        "length": "36:36",
+        "date": "2026-10-04",
         "exact": false
       },
       {
@@ -43,23 +57,16 @@
         "length": "44:24",
         "date": "2026-08-20",
         "exact": true
-      },
-      {
-        "v": "zCgg7u36IBw",
-        "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
-        "length": "42:12",
-        "date": "2026-08-13",
-        "exact": true
-      },
-      {
-        "v": "-KljLw6Kz2o",
-        "title": "Fed Silence & Tightening Spread Environment | Real Yield 8/6/2026",
-        "length": "42:26",
-        "date": "2026-08-06",
-        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "IGeYWFh7io4",
+        "title": "Markets Rotate as Tech Rally Pauses & Remembering Warren Buffett",
+        "length": "1:32:26",
+        "date": "2026-12-02",
+        "exact": false
+      },
       {
         "v": "N15RzzGSA0A",
         "title": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
@@ -107,13 +114,6 @@
         "title": "Anthropic’s Historic IPO Debuts",
         "length": "1:39:59",
         "date": "2026-11-19",
-        "exact": false
-      },
-      {
-        "v": "YS37nFgi39Q",
-        "title": "Seesaw Day for Markets, Anthropic IPO Looms",
-        "length": "1:42:59",
-        "date": "2026-11-18",
         "exact": false
       }
     ],
