@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:01:57.832Z",
+  "generatedAt": "2026-12-04T20:59:16.690Z",
   "shows": {
     "realyield": [
       {
@@ -10,10 +10,24 @@
         "exact": false
       },
       {
+        "v": "WJ0RVoLofJ4",
+        "title": "Hot US Inflation, Treasury Safe Haven, CoreWeave's Credit Risk",
+        "length": "41:19",
+        "date": "2026-11-04",
+        "exact": false
+      },
+      {
         "v": "MUjZPuDYXUs",
         "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
         "length": "41:38",
         "date": "2026-11-03",
+        "exact": false
+      },
+      {
+        "v": "dq-oE539kzU",
+        "title": "Bond Yields Soar, Spiking Fed Rate Hike Bets",
+        "length": "36:36",
+        "date": "2026-10-05",
         "exact": false
       },
       {
@@ -42,20 +56,6 @@
         "title": "Awaiting Warsh, AI 'Bust,' High Ed Fear | Real Yield 8/27/2026",
         "length": "44:17",
         "date": "2026-08-27",
-        "exact": true
-      },
-      {
-        "v": "5tXMlxjGsiI",
-        "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
-        "length": "44:24",
-        "date": "2026-08-20",
-        "exact": true
-      },
-      {
-        "v": "zCgg7u36IBw",
-        "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
-        "length": "42:12",
-        "date": "2026-08-13",
         "exact": true
       }
     ],
@@ -119,6 +119,13 @@
     ],
     "moneystuff": [
       {
+        "v": "yaPqskv7ze0",
+        "title": "Alpha Never Sleeps | Money Stuff: The Podcast",
+        "length": "34:40",
+        "date": "2026-12-04",
+        "exact": false
+      },
+      {
         "v": "4s0UjzfErSc",
         "title": "Mary in America: Adriana Robertson | Money Stuff: The Podcast",
         "length": "37:32",
@@ -165,13 +172,6 @@
         "title": "Release Me From This Demon | Money Stuff: The Podcast",
         "length": "37:58",
         "date": "2026-10-16",
-        "exact": false
-      },
-      {
-        "v": "W-vFLSUVv3c",
-        "title": "Jeremy Maletz | Money Stuff: The Podcast",
-        "length": "54:25",
-        "date": "2026-10-09",
         "exact": false
       }
     ]
