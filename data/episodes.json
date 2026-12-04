@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:48:17.561Z",
+  "generatedAt": "2026-12-04T08:01:57.832Z",
   "shows": {
     "realyield": [
       {
@@ -14,13 +14,6 @@
         "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
         "length": "41:38",
         "date": "2026-11-03",
-        "exact": false
-      },
-      {
-        "v": "dq-oE539kzU",
-        "title": "Bond Yields Soar, Spiking Fed Rate Hike Bets",
-        "length": "36:36",
-        "date": "2026-10-04",
         "exact": false
       },
       {
@@ -57,9 +50,23 @@
         "length": "44:24",
         "date": "2026-08-20",
         "exact": true
+      },
+      {
+        "v": "zCgg7u36IBw",
+        "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
+        "length": "42:12",
+        "date": "2026-08-13",
+        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "LV6Lmjv1HzI",
+        "title": "Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
+        "length": "1:30:34",
+        "date": "2026-12-03",
+        "exact": false
+      },
       {
         "v": "IGeYWFh7io4",
         "title": "Markets Rotate as Tech Rally Pauses & Remembering Warren Buffett",
@@ -107,13 +114,6 @@
         "title": "Historic Market Selloff Deepens After Anthropic IPO",
         "length": "1:39:36",
         "date": "2026-11-20",
-        "exact": false
-      },
-      {
-        "v": "eBeXNLoskHk",
-        "title": "Anthropic’s Historic IPO Debuts",
-        "length": "1:39:59",
-        "date": "2026-11-19",
         "exact": false
       }
     ],
