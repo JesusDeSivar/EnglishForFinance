@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:59:16.690Z",
+  "generatedAt": "2026-12-05T08:01:21.425Z",
   "shows": {
     "realyield": [
       {
@@ -21,13 +21,6 @@
         "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
         "length": "41:38",
         "date": "2026-11-03",
-        "exact": false
-      },
-      {
-        "v": "dq-oE539kzU",
-        "title": "Bond Yields Soar, Spiking Fed Rate Hike Bets",
-        "length": "36:36",
-        "date": "2026-10-05",
         "exact": false
       },
       {
@@ -57,9 +50,23 @@
         "length": "44:17",
         "date": "2026-08-27",
         "exact": true
+      },
+      {
+        "v": "5tXMlxjGsiI",
+        "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
+        "length": "44:24",
+        "date": "2026-08-20",
+        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "ntLl1_nFdbY",
+        "title": "Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
+        "length": "1:32:49",
+        "date": "2026-12-04",
+        "exact": false
+      },
       {
         "v": "LV6Lmjv1HzI",
         "title": "Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
@@ -107,13 +114,6 @@
         "title": "Jensen Huang Returns as Nvidia Fuels Historic Rally",
         "length": "1:47:13",
         "date": "2026-11-23",
-        "exact": false
-      },
-      {
-        "v": "dM5_l_31zIU",
-        "title": "Historic Market Selloff Deepens After Anthropic IPO",
-        "length": "1:39:36",
-        "date": "2026-11-20",
         "exact": false
       }
     ],
