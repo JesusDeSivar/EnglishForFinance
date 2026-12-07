@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:41:22.349Z",
+  "generatedAt": "2026-12-07T08:33:08.754Z",
   "shows": {
     "realyield": [
       {
@@ -7,6 +7,13 @@
         "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
         "length": "42:54",
         "date": "2026-11-13",
+        "exact": false
+      },
+      {
+        "v": "WJ0RVoLofJ4",
+        "title": "Hot US Inflation, Treasury Safe Haven, CoreWeave's Credit Risk",
+        "length": "41:19",
+        "date": "2026-11-07",
         "exact": false
       },
       {
@@ -49,13 +56,6 @@
         "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
         "length": "44:24",
         "date": "2026-08-20",
-        "exact": true
-      },
-      {
-        "v": "zCgg7u36IBw",
-        "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
-        "length": "42:12",
-        "date": "2026-08-13",
         "exact": true
       }
     ],
