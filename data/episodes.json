@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:33:08.754Z",
+  "generatedAt": "2026-12-08T02:17:42.337Z",
   "shows": {
     "realyield": [
       {
@@ -21,6 +21,13 @@
         "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
         "length": "41:38",
         "date": "2026-11-03",
+        "exact": false
+      },
+      {
+        "v": "dq-oE539kzU",
+        "title": "Bond Yields Soar, Spiking Fed Rate Hike Bets",
+        "length": "36:36",
+        "date": "2026-10-08",
         "exact": false
       },
       {
@@ -50,16 +57,16 @@
         "length": "44:17",
         "date": "2026-08-27",
         "exact": true
-      },
-      {
-        "v": "5tXMlxjGsiI",
-        "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
-        "length": "44:24",
-        "date": "2026-08-20",
-        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "NjpUng4NQr8",
+        "title": "Tech Stocks Slide as AI Selloff Deepens",
+        "length": "1:30:59",
+        "date": "2026-12-07",
+        "exact": false
+      },
       {
         "v": "ntLl1_nFdbY",
         "title": "Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
@@ -107,13 +114,6 @@
         "title": "AI Stocks Retreat as Markets Rotate Beyond Tech",
         "length": "1:30:05",
         "date": "2026-11-24",
-        "exact": false
-      },
-      {
-        "v": "8lNZrj_bU_4",
-        "title": "Jensen Huang Returns as Nvidia Fuels Historic Rally",
-        "length": "1:47:13",
-        "date": "2026-11-23",
         "exact": false
       }
     ],
