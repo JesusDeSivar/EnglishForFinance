@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:17:42.337Z",
+  "generatedAt": "2026-12-08T18:46:16.544Z",
   "shows": {
     "realyield": [
       {
@@ -7,6 +7,20 @@
         "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
         "length": "42:54",
         "date": "2026-11-13",
+        "exact": false
+      },
+      {
+        "v": "9aQ4yuCbDTo",
+        "title": "AI Spending Woes, Investors Seek Havens, France Debt Crisis",
+        "length": "41:57",
+        "date": "2026-11-08",
+        "exact": false
+      },
+      {
+        "v": "A1BPJWX1Cso",
+        "title": "Lagarde's Exit, Safe Havens, Record Credit Sales",
+        "length": "42:29",
+        "date": "2026-11-08",
         "exact": false
       },
       {
@@ -42,20 +56,6 @@
         "title": "US Yields Surge, Calling Bessent's Bluff | Real Yield 9/10/2026",
         "length": "41:20",
         "date": "2026-09-10",
-        "exact": true
-      },
-      {
-        "v": "SGqvvwZsaH8",
-        "title": "Global Bond Yields Rise, Waller Speaks Out | Real Yield 9/3/2026",
-        "length": "43:04",
-        "date": "2026-09-03",
-        "exact": true
-      },
-      {
-        "v": "uOKfGB2yN2E",
-        "title": "Awaiting Warsh, AI 'Bust,' High Ed Fear | Real Yield 8/27/2026",
-        "length": "44:17",
-        "date": "2026-08-27",
         "exact": true
       }
     ],
