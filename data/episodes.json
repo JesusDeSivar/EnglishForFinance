@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:46:16.544Z",
+  "generatedAt": "2026-12-09T11:40:40.474Z",
   "shows": {
     "realyield": [
       {
@@ -13,13 +13,6 @@
         "v": "9aQ4yuCbDTo",
         "title": "AI Spending Woes, Investors Seek Havens, France Debt Crisis",
         "length": "41:57",
-        "date": "2026-11-08",
-        "exact": false
-      },
-      {
-        "v": "A1BPJWX1Cso",
-        "title": "Lagarde's Exit, Safe Havens, Record Credit Sales",
-        "length": "42:29",
         "date": "2026-11-08",
         "exact": false
       },
@@ -57,9 +50,23 @@
         "length": "41:20",
         "date": "2026-09-10",
         "exact": true
+      },
+      {
+        "v": "SGqvvwZsaH8",
+        "title": "Global Bond Yields Rise, Waller Speaks Out | Real Yield 9/3/2026",
+        "length": "43:04",
+        "date": "2026-09-03",
+        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "9X_i_9cXaaE",
+        "title": "Stocks Rebound Ahead of Fed Decision as AI Concerns Persist",
+        "length": "1:29:28",
+        "date": "2026-12-08",
+        "exact": false
+      },
       {
         "v": "NjpUng4NQr8",
         "title": "Tech Stocks Slide as AI Selloff Deepens",
@@ -107,13 +114,6 @@
         "title": "Markets Stage a Stunning Reversal Ahead of Thanksgiving",
         "length": "1:29:50",
         "date": "2026-11-25",
-        "exact": false
-      },
-      {
-        "v": "VeCV3XT5EKM",
-        "title": "AI Stocks Retreat as Markets Rotate Beyond Tech",
-        "length": "1:30:05",
-        "date": "2026-11-24",
         "exact": false
       }
     ],
