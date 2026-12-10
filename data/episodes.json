@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-10T03:19:03.771Z",
+  "generatedAt": "2026-12-10T23:06:07.371Z",
   "shows": {
     "realyield": [
+      {
+        "v": "yFFKEE10ngY",
+        "title": "Markets Rattled By Fed, CPI; Credit Fears Worsen",
+        "length": "41:50",
+        "date": "2026-12-10",
+        "exact": false
+      },
       {
         "v": "ROVLEI-YNM8",
         "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
         "length": "42:54",
         "date": "2026-11-13",
-        "exact": false
-      },
-      {
-        "v": "WJ0RVoLofJ4",
-        "title": "Hot US Inflation, Treasury Safe Haven, CoreWeave's Credit Risk",
-        "length": "41:19",
-        "date": "2026-11-07",
         "exact": false
       },
       {
@@ -61,6 +61,13 @@
     ],
     "theclose": [
       {
+        "v": "xV9q6GcMyxg",
+        "title": "Stocks Plunge as AI Financing Fears Rattle Wall Street",
+        "length": "1:37:14",
+        "date": "2026-12-10",
+        "exact": false
+      },
+      {
         "v": "MvHCWgU0uso",
         "title": "Fed Raises Rates as Warsh Signals More Hikes in 2027",
         "length": "1:16:08",
@@ -107,13 +114,6 @@
         "title": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
         "length": "1:37:00",
         "date": "2026-12-01",
-        "exact": false
-      },
-      {
-        "v": "Vgn2HgHaxtY",
-        "title": "Stocks Rally as Anthropic Rebounds & AI Optimism Returns",
-        "length": "1:34:40",
-        "date": "2026-11-30",
         "exact": false
       }
     ],
