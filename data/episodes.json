@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:40:40.474Z",
+  "generatedAt": "2026-12-10T03:19:03.771Z",
   "shows": {
     "realyield": [
       {
@@ -7,13 +7,6 @@
         "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
         "length": "42:54",
         "date": "2026-11-13",
-        "exact": false
-      },
-      {
-        "v": "9aQ4yuCbDTo",
-        "title": "AI Spending Woes, Investors Seek Havens, France Debt Crisis",
-        "length": "41:57",
-        "date": "2026-11-08",
         "exact": false
       },
       {
@@ -28,13 +21,6 @@
         "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
         "length": "41:38",
         "date": "2026-11-03",
-        "exact": false
-      },
-      {
-        "v": "dq-oE539kzU",
-        "title": "Bond Yields Soar, Spiking Fed Rate Hike Bets",
-        "length": "36:36",
-        "date": "2026-10-08",
         "exact": false
       },
       {
@@ -57,9 +43,30 @@
         "length": "43:04",
         "date": "2026-09-03",
         "exact": true
+      },
+      {
+        "v": "uOKfGB2yN2E",
+        "title": "Awaiting Warsh, AI 'Bust,' High Ed Fear | Real Yield 8/27/2026",
+        "length": "44:17",
+        "date": "2026-08-27",
+        "exact": true
+      },
+      {
+        "v": "5tXMlxjGsiI",
+        "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
+        "length": "44:24",
+        "date": "2026-08-20",
+        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "MvHCWgU0uso",
+        "title": "Fed Raises Rates as Warsh Signals More Hikes in 2027",
+        "length": "1:16:08",
+        "date": "2026-12-09",
+        "exact": false
+      },
       {
         "v": "9X_i_9cXaaE",
         "title": "Stocks Rebound Ahead of Fed Decision as AI Concerns Persist",
@@ -107,13 +114,6 @@
         "title": "Stocks Rally as Anthropic Rebounds & AI Optimism Returns",
         "length": "1:34:40",
         "date": "2026-11-30",
-        "exact": false
-      },
-      {
-        "v": "isFCC0mJuzU",
-        "title": "Markets Stage a Stunning Reversal Ahead of Thanksgiving",
-        "length": "1:29:50",
-        "date": "2026-11-25",
         "exact": false
       }
     ],
