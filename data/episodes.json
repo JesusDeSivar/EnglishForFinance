@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:06:07.371Z",
+  "generatedAt": "2026-12-12T09:44:56.150Z",
   "shows": {
     "realyield": [
       {
@@ -14,6 +14,20 @@
         "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
         "length": "42:54",
         "date": "2026-11-13",
+        "exact": false
+      },
+      {
+        "v": "A1BPJWX1Cso",
+        "title": "Lagarde's Exit, Safe Havens, Record Credit Sales",
+        "length": "42:29",
+        "date": "2026-11-12",
+        "exact": false
+      },
+      {
+        "v": "WJ0RVoLofJ4",
+        "title": "Hot US Inflation, Treasury Safe Haven, CoreWeave's Credit Risk",
+        "length": "41:19",
+        "date": "2026-11-12",
         "exact": false
       },
       {
@@ -43,23 +57,16 @@
         "length": "43:04",
         "date": "2026-09-03",
         "exact": true
-      },
-      {
-        "v": "uOKfGB2yN2E",
-        "title": "Awaiting Warsh, AI 'Bust,' High Ed Fear | Real Yield 8/27/2026",
-        "length": "44:17",
-        "date": "2026-08-27",
-        "exact": true
-      },
-      {
-        "v": "5tXMlxjGsiI",
-        "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
-        "length": "44:24",
-        "date": "2026-08-20",
-        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "lgAbTpDiulw",
+        "title": "AI Stocks Rebound as Oil Prices Retreat",
+        "length": "1:28:44",
+        "date": "2026-12-11",
+        "exact": false
+      },
       {
         "v": "xV9q6GcMyxg",
         "title": "Stocks Plunge as AI Financing Fears Rattle Wall Street",
@@ -108,16 +115,16 @@
         "length": "1:32:26",
         "date": "2026-12-02",
         "exact": false
-      },
-      {
-        "v": "N15RzzGSA0A",
-        "title": "Nvidia, Jensen Huang & Political Risks Threaten AI Rally",
-        "length": "1:37:00",
-        "date": "2026-12-01",
-        "exact": false
       }
     ],
     "moneystuff": [
+      {
+        "v": "EE60i9PyZbA",
+        "title": "Lunch With Levine | Money Stuff: The Podcast",
+        "length": "40:55",
+        "date": "2026-12-11",
+        "exact": false
+      },
       {
         "v": "yaPqskv7ze0",
         "title": "Alpha Never Sleeps | Money Stuff: The Podcast",
@@ -165,13 +172,6 @@
         "title": "Tice Brown | Money Stuff: The Podcast",
         "length": "43:42",
         "date": "2026-10-23",
-        "exact": false
-      },
-      {
-        "v": "DW96xfD_TBo",
-        "title": "Release Me From This Demon | Money Stuff: The Podcast",
-        "length": "37:58",
-        "date": "2026-10-16",
         "exact": false
       }
     ]
