@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:55:49.854Z",
+  "generatedAt": "2026-12-15T14:09:01.050Z",
   "shows": {
     "realyield": [
       {
@@ -61,6 +61,13 @@
     ],
     "theclose": [
       {
+        "v": "u8-BWxBy1jA",
+        "title": "Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets",
+        "length": "1:29:52",
+        "date": "2026-12-14",
+        "exact": false
+      },
+      {
         "v": "lgAbTpDiulw",
         "title": "AI Stocks Rebound as Oil Prices Retreat",
         "length": "1:28:44",
@@ -107,13 +114,6 @@
         "title": "Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
         "length": "1:30:34",
         "date": "2026-12-03",
-        "exact": false
-      },
-      {
-        "v": "IGeYWFh7io4",
-        "title": "Markets Rotate as Tech Rally Pauses & Remembering Warren Buffett",
-        "length": "1:32:26",
-        "date": "2026-12-02",
         "exact": false
       }
     ],
