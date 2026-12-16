@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:09:01.050Z",
+  "generatedAt": "2026-12-16T08:41:59.221Z",
   "shows": {
     "realyield": [
       {
@@ -21,6 +21,13 @@
         "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
         "length": "41:38",
         "date": "2026-11-03",
+        "exact": false
+      },
+      {
+        "v": "WJ0RVoLofJ4",
+        "title": "Hot US Inflation, Treasury Safe Haven, CoreWeave's Credit Risk",
+        "length": "41:19",
+        "date": "2026-10-17",
         "exact": false
       },
       {
@@ -50,16 +57,16 @@
         "length": "44:17",
         "date": "2026-08-27",
         "exact": true
-      },
-      {
-        "v": "5tXMlxjGsiI",
-        "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
-        "length": "44:24",
-        "date": "2026-08-20",
-        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "6zmrFeAzEB8",
+        "title": "Wall Street Cuts 2027 Forecasts as Market Selloff Deepens",
+        "length": "1:38:49",
+        "date": "2026-12-15",
+        "exact": false
+      },
       {
         "v": "u8-BWxBy1jA",
         "title": "Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets",
@@ -107,13 +114,6 @@
         "title": "Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
         "length": "1:32:49",
         "date": "2026-12-04",
-        "exact": false
-      },
-      {
-        "v": "LV6Lmjv1HzI",
-        "title": "Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
-        "length": "1:30:34",
-        "date": "2026-12-03",
         "exact": false
       }
     ],
