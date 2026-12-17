@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:41:59.221Z",
+  "generatedAt": "2026-12-17T06:06:25.822Z",
   "shows": {
     "realyield": [
       {
@@ -61,6 +61,13 @@
     ],
     "theclose": [
       {
+        "v": "IjIgmAbAdvg",
+        "title": "Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech",
+        "length": "1:30:04",
+        "date": "2026-12-16",
+        "exact": false
+      },
+      {
         "v": "6zmrFeAzEB8",
         "title": "Wall Street Cuts 2027 Forecasts as Market Selloff Deepens",
         "length": "1:38:49",
@@ -107,13 +114,6 @@
         "title": "Tech Stocks Slide as AI Selloff Deepens",
         "length": "1:30:59",
         "date": "2026-12-07",
-        "exact": false
-      },
-      {
-        "v": "ntLl1_nFdbY",
-        "title": "Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
-        "length": "1:32:49",
-        "date": "2026-12-04",
         "exact": false
       }
     ],
