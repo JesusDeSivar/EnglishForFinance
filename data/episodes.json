@@ -1,26 +1,12 @@
 {
-  "generatedAt": "2026-12-17T22:14:47.913Z",
+  "generatedAt": "2026-12-18T05:36:54.601Z",
   "shows": {
     "realyield": [
       {
-        "v": "yFFKEE10ngY",
-        "title": "Markets Rattled By Fed, CPI; Credit Fears Worsen",
-        "length": "41:50",
-        "date": "2026-12-10",
-        "exact": false
-      },
-      {
-        "v": "ROVLEI-YNM8",
-        "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
-        "length": "42:54",
-        "date": "2026-11-13",
-        "exact": false
-      },
-      {
-        "v": "MUjZPuDYXUs",
-        "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
-        "length": "41:38",
-        "date": "2026-11-03",
+        "v": "A1BPJWX1Cso",
+        "title": "Lagarde's Exit, Safe Havens, Record Credit Sales",
+        "length": "42:29",
+        "date": "2026-11-18",
         "exact": false
       },
       {
@@ -57,9 +43,30 @@
         "length": "44:24",
         "date": "2026-08-20",
         "exact": true
+      },
+      {
+        "v": "zCgg7u36IBw",
+        "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
+        "length": "42:12",
+        "date": "2026-08-13",
+        "exact": true
+      },
+      {
+        "v": "-KljLw6Kz2o",
+        "title": "Fed Silence & Tightening Spread Environment | Real Yield 8/6/2026",
+        "length": "42:26",
+        "date": "2026-08-06",
+        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "BtDw-ZMVcRs",
+        "title": "AI Rally Accelerates as Chip Stocks Stage Historic Comeback",
+        "length": "1:34:45",
+        "date": "2026-12-17",
+        "exact": false
+      },
       {
         "v": "IjIgmAbAdvg",
         "title": "Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech",
@@ -107,13 +114,6 @@
         "title": "Stocks Rebound Ahead of Fed Decision as AI Concerns Persist",
         "length": "1:29:28",
         "date": "2026-12-08",
-        "exact": false
-      },
-      {
-        "v": "NjpUng4NQr8",
-        "title": "Tech Stocks Slide as AI Selloff Deepens",
-        "length": "1:30:59",
-        "date": "2026-12-07",
         "exact": false
       }
     ],
