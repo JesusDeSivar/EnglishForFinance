@@ -1,12 +1,33 @@
 {
-  "generatedAt": "2026-12-18T05:36:54.601Z",
+  "generatedAt": "2026-12-18T12:59:46.590Z",
   "shows": {
     "realyield": [
       {
-        "v": "A1BPJWX1Cso",
-        "title": "Lagarde's Exit, Safe Havens, Record Credit Sales",
-        "length": "42:29",
+        "v": "yFFKEE10ngY",
+        "title": "Markets Rattled By Fed, CPI; Credit Fears Worsen",
+        "length": "41:50",
+        "date": "2026-12-11",
+        "exact": false
+      },
+      {
+        "v": "ROVLEI-YNM8",
+        "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
+        "length": "42:54",
         "date": "2026-11-18",
+        "exact": false
+      },
+      {
+        "v": "MUjZPuDYXUs",
+        "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
+        "length": "41:38",
+        "date": "2026-10-19",
+        "exact": false
+      },
+      {
+        "v": "WJ0RVoLofJ4",
+        "title": "Hot US Inflation, Treasury Safe Haven, CoreWeave's Credit Risk",
+        "length": "41:19",
+        "date": "2026-10-19",
         "exact": false
       },
       {
@@ -35,27 +56,6 @@
         "title": "Awaiting Warsh, AI 'Bust,' High Ed Fear | Real Yield 8/27/2026",
         "length": "44:17",
         "date": "2026-08-27",
-        "exact": true
-      },
-      {
-        "v": "5tXMlxjGsiI",
-        "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
-        "length": "44:24",
-        "date": "2026-08-20",
-        "exact": true
-      },
-      {
-        "v": "zCgg7u36IBw",
-        "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
-        "length": "42:12",
-        "date": "2026-08-13",
-        "exact": true
-      },
-      {
-        "v": "-KljLw6Kz2o",
-        "title": "Fed Silence & Tightening Spread Environment | Real Yield 8/6/2026",
-        "length": "42:26",
-        "date": "2026-08-06",
         "exact": true
       }
     ],
