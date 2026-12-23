@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:18:05.657Z",
+  "generatedAt": "2026-12-23T06:15:21.880Z",
   "shows": {
     "realyield": [
       {
@@ -31,6 +31,13 @@
         "exact": true
       },
       {
+        "v": "DiFv6xN4q8o",
+        "title": "US Yields Surge, Calling Bessent's Bluff | Real Yield 9/10/2026",
+        "length": "41:20",
+        "date": "2026-09-10",
+        "exact": true
+      },
+      {
         "v": "SGqvvwZsaH8",
         "title": "Global Bond Yields Rise, Waller Speaks Out | Real Yield 9/3/2026",
         "length": "43:04",
@@ -49,13 +56,6 @@
         "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
         "length": "44:24",
         "date": "2026-08-20",
-        "exact": true
-      },
-      {
-        "v": "zCgg7u36IBw",
-        "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
-        "length": "42:12",
-        "date": "2026-08-13",
         "exact": true
       }
     ],
