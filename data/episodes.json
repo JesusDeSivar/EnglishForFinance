@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:22:35.914Z",
+  "generatedAt": "2026-12-24T14:08:19.956Z",
   "shows": {
     "realyield": [
       {
@@ -17,13 +17,6 @@
         "exact": false
       },
       {
-        "v": "dq-oE539kzU",
-        "title": "Bond Yields Soar, Spiking Fed Rate Hike Bets",
-        "length": "36:36",
-        "date": "2026-10-25",
-        "exact": false
-      },
-      {
         "v": "MUjZPuDYXUs",
         "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
         "length": "41:38",
@@ -35,6 +28,13 @@
         "title": "Fed Hikes, Warsh's Credibility, Credit Concerns | Real Yield 9/17/2026",
         "length": "29:26",
         "date": "2026-09-17",
+        "exact": true
+      },
+      {
+        "v": "DiFv6xN4q8o",
+        "title": "US Yields Surge, Calling Bessent's Bluff | Real Yield 9/10/2026",
+        "length": "41:20",
+        "date": "2026-09-10",
         "exact": true
       },
       {
