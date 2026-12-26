@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:12:33.466Z",
+  "generatedAt": "2026-12-26T13:26:15.912Z",
   "shows": {
     "realyield": [
       {
@@ -10,24 +10,17 @@
         "exact": false
       },
       {
-        "v": "ROVLEI-YNM8",
-        "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
-        "length": "42:54",
-        "date": "2026-11-18",
-        "exact": false
-      },
-      {
-        "v": "MUjZPuDYXUs",
-        "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
-        "length": "41:38",
-        "date": "2026-10-19",
-        "exact": false
-      },
-      {
         "v": "a0veIlccyps",
         "title": "Fed Hikes, Warsh's Credibility, Credit Concerns | Real Yield 9/17/2026",
         "length": "29:26",
         "date": "2026-09-17",
+        "exact": true
+      },
+      {
+        "v": "DiFv6xN4q8o",
+        "title": "US Yields Surge, Calling Bessent's Bluff | Real Yield 9/10/2026",
+        "length": "41:20",
+        "date": "2026-09-10",
         "exact": true
       },
       {
@@ -56,6 +49,13 @@
         "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
         "length": "42:12",
         "date": "2026-08-13",
+        "exact": true
+      },
+      {
+        "v": "-KljLw6Kz2o",
+        "title": "Fed Silence & Tightening Spread Environment | Real Yield 8/6/2026",
+        "length": "42:26",
+        "date": "2026-08-06",
         "exact": true
       }
     ],
