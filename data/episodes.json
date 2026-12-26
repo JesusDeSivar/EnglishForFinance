@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:49:47.488Z",
+  "generatedAt": "2026-12-26T06:12:33.466Z",
   "shows": {
     "realyield": [
       {
@@ -17,13 +17,6 @@
         "exact": false
       },
       {
-        "v": "WJ0RVoLofJ4",
-        "title": "Hot US Inflation, Treasury Safe Haven, CoreWeave's Credit Risk",
-        "length": "41:19",
-        "date": "2026-10-26",
-        "exact": false
-      },
-      {
         "v": "MUjZPuDYXUs",
         "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
         "length": "41:38",
@@ -38,13 +31,6 @@
         "exact": true
       },
       {
-        "v": "DiFv6xN4q8o",
-        "title": "US Yields Surge, Calling Bessent's Bluff | Real Yield 9/10/2026",
-        "length": "41:20",
-        "date": "2026-09-10",
-        "exact": true
-      },
-      {
         "v": "SGqvvwZsaH8",
         "title": "Global Bond Yields Rise, Waller Speaks Out | Real Yield 9/3/2026",
         "length": "43:04",
@@ -56,6 +42,20 @@
         "title": "Awaiting Warsh, AI 'Bust,' High Ed Fear | Real Yield 8/27/2026",
         "length": "44:17",
         "date": "2026-08-27",
+        "exact": true
+      },
+      {
+        "v": "5tXMlxjGsiI",
+        "title": "Bonds Fall on Doubts Over Treasury's Plan | Real Yield 8/20/2026",
+        "length": "44:24",
+        "date": "2026-08-20",
+        "exact": true
+      },
+      {
+        "v": "zCgg7u36IBw",
+        "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
+        "length": "42:12",
+        "date": "2026-08-13",
         "exact": true
       }
     ],
