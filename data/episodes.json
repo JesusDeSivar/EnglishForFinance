@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:08:53.233Z",
+  "generatedAt": "2026-12-30T06:49:07.426Z",
   "shows": {
     "realyield": [
       {
@@ -31,13 +31,6 @@
         "exact": true
       },
       {
-        "v": "DiFv6xN4q8o",
-        "title": "US Yields Surge, Calling Bessent's Bluff | Real Yield 9/10/2026",
-        "length": "41:20",
-        "date": "2026-09-10",
-        "exact": true
-      },
-      {
         "v": "SGqvvwZsaH8",
         "title": "Global Bond Yields Rise, Waller Speaks Out | Real Yield 9/3/2026",
         "length": "43:04",
@@ -57,9 +50,23 @@
         "length": "44:24",
         "date": "2026-08-20",
         "exact": true
+      },
+      {
+        "v": "zCgg7u36IBw",
+        "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
+        "length": "42:12",
+        "date": "2026-08-13",
+        "exact": true
       }
     ],
     "theclose": [
+      {
+        "v": "g1sGfyFmWuE",
+        "title": "Wall Street Rally Broadens as Consumer & Energy Stocks Lead",
+        "length": "1:32:25",
+        "date": "2026-12-19",
+        "exact": false
+      },
       {
         "v": "FCtIdF9zLQQ",
         "title": "AI Rally Accelerates as Chip Stocks Stage Historic Comeback | 12/17/2026",
@@ -68,10 +75,31 @@
         "exact": true
       },
       {
-        "v": "9X_i_9cXaaE",
-        "title": "Stocks Rebound Ahead of Fed Decision as AI Concerns Persist",
-        "length": "1:29:28",
-        "date": "2026-12-15",
+        "v": "IjIgmAbAdvg",
+        "title": "Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech",
+        "length": "1:30:04",
+        "date": "2026-12-17",
+        "exact": false
+      },
+      {
+        "v": "6zmrFeAzEB8",
+        "title": "Wall Street Cuts 2027 Forecasts as Market Selloff Deepens",
+        "length": "1:38:49",
+        "date": "2026-12-16",
+        "exact": false
+      },
+      {
+        "v": "u8-BWxBy1jA",
+        "title": "Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets",
+        "length": "1:29:52",
+        "date": "2026-12-16",
+        "exact": false
+      },
+      {
+        "v": "MvHCWgU0uso",
+        "title": "Fed Raises Rates as Warsh Signals More Hikes in 2027",
+        "length": "1:16:08",
+        "date": "2026-12-16",
         "exact": false
       },
       {
@@ -86,34 +114,6 @@
         "title": "Stocks Plunge as AI Financing Fears Rattle Wall Street",
         "length": "1:37:14",
         "date": "2026-12-10",
-        "exact": false
-      },
-      {
-        "v": "IGeYWFh7io4",
-        "title": "Markets Rotate as Tech Rally Pauses & Remembering Warren Buffett",
-        "length": "1:32:26",
-        "date": "2026-12-08",
-        "exact": false
-      },
-      {
-        "v": "VeCV3XT5EKM",
-        "title": "AI Stocks Retreat as Markets Rotate Beyond Tech",
-        "length": "1:30:05",
-        "date": "2026-11-29",
-        "exact": false
-      },
-      {
-        "v": "8lNZrj_bU_4",
-        "title": "Jensen Huang Returns as Nvidia Fuels Historic Rally",
-        "length": "1:47:13",
-        "date": "2026-11-29",
-        "exact": false
-      },
-      {
-        "v": "dM5_l_31zIU",
-        "title": "Historic Market Selloff Deepens After Anthropic IPO",
-        "length": "1:39:36",
-        "date": "2026-11-29",
         "exact": false
       }
     ],
