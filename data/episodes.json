@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:49:07.426Z",
+  "generatedAt": "2026-12-30T19:42:56.423Z",
   "shows": {
     "realyield": [
       {
@@ -14,13 +14,6 @@
         "title": "Jensen Exits, AI Debt Under Review, Treasuries Slide",
         "length": "42:54",
         "date": "2026-11-26",
-        "exact": false
-      },
-      {
-        "v": "MUjZPuDYXUs",
-        "title": "Global Bonds Pressure Markets, Hyperscaler Debt, Schools Strained",
-        "length": "41:38",
-        "date": "2026-10-27",
         "exact": false
       },
       {
@@ -56,6 +49,13 @@
         "title": "Inflation Softens, Nvidia's $500B Plan | Real Yield 8/13/2026",
         "length": "42:12",
         "date": "2026-08-13",
+        "exact": true
+      },
+      {
+        "v": "-KljLw6Kz2o",
+        "title": "Fed Silence & Tightening Spread Environment | Real Yield 8/6/2026",
+        "length": "42:26",
+        "date": "2026-08-06",
         "exact": true
       }
     ],
